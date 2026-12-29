@@ -1,21 +1,19 @@
 # Contributing
 
-Thank you for helping. The most useful thing is to **run it on your cube and say how it went**, also when it worked: so far it has run on one. There is a
-[form for that](https://github.com/jeffcaldwellca/wowcube-doom/issues/new/choose).
+If you run this on your cube, please [open an issue](https://github.com/jeffcaldwellca/wowcube-doom/issues/new/choose) and say how it went, even if it just worked. It has only been
+tried on one so far.
 
-## Changing something
+## Code changes
 
-1. `tools/build.sh` once, then `tools/build.sh --app` after a change in `app_doomcube/` or `port/`.
-2. `tools/test.sh` must end with "all fine". It also runs on every pull request, on a clean Mac.
-3. All modules have to do the same thing at the same tick. What only one module knows must never change the game. The comments in `app_doomcube.h` say what is safe.
-4. Memory is full: every KB of code is one page of cache less, and that costs frames. `buildcube.py` prints the pages.
-5. Say in the pull request whether you tried it on a real cube.
+Run `tools/build.sh` once. After changing something in `app_doomcube/` or `port/`, `tools/build.sh --app` is quicker. `tools/test.sh` should finish with "all fine"; it also runs on
+pull requests.
 
-Good first things to try: a build on Linux, the quarters in step, another free WAD.
+- All eight modules have to do the same thing on the same tick, so don't let anything only one module knows affect the game. Comments in `app_doomcube.h` say what is safe to use.
+- Memory is tight. Every extra KB of code takes a page from the cache and costs some frame rate. `buildcube.py` prints how many pages are left.
+- Mention in the pull request whether you tried it on a real cube.
 
-## Firm rules
+A Linux build would be useful, and so would keeping the four quarters in step.
 
-- **No game data that is not free**: no WADs, pictures or sounds of id Software, also not in issues or screenshots.
-- **Nothing copied from WowCube's kit.** It states no licence. The build uses it from their own repository.
+Please don't add id Software's game data, including in screenshots, or files copied from WowCube's kit, which has no licence.
 
-Contributions are under GPL-2.0-or-later, the licence of the project.
+Contributions are under GPL-2.0-or-later.
