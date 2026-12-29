@@ -1,0 +1,13 @@
+build/
+out/
+dist/
+__pycache__/
+.DS_Store
+# game data and what is made from it
+*.wad
+*.WAD
+*.oct
+**/art/packed/
+index.bin
+app_*_ids.h
+app_doomcube/sound/assets/

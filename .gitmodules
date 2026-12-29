@@ -1,0 +1,6 @@
+[submodule "vendor/wowcube-create"]
+	path = vendor/wowcube-create
+	url = https://github.com/wowcube/wowcube-create
+[submodule "vendor/dmc100-doom"]
+	path = vendor/dmc100-doom
+	url = https://github.com/ArturBieniek4/DMC100-Doom

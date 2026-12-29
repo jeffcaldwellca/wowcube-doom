@@ -1,0 +1,33 @@
+name: It does not work
+description: The build fails, or the game does something wrong on the cube
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options: [Building it, On the cube, Somewhere else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you do just before?
+      description: "Building: paste what it printed. On the cube: what the screens showed (an ERROR text?), and whether you had just twisted, tapped or changed the level. No screenshots of commercial game data, please."
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M2, macOS 26.5
+  - type: input
+    id: cube
+    attributes:
+      label: Which cube, and its software version
+      placeholder: Rubik's Founders Edition, OctaviOS ...
+  - type: dropdown
+    id: data
+    attributes:
+      label: Which build?
+      options: [Freedoom (tools/build.sh), My own WAD (--wad)]

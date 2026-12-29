@@ -1,0 +1,4 @@
+# Python packages of the build and the tests, in build/venv
+numpy>=2,<3
+pillow>=11,<13
+unicorn==2.1.4

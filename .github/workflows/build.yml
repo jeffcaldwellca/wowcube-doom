@@ -1,0 +1,19 @@
+name: Build and test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: brew install --quiet llvm arm-none-eabi-gcc ffmpeg
+      - name: Build from nothing
+        run: tools/build.sh
+      - name: Play it in the emulator, against the original engine
+        run: tools/test.sh

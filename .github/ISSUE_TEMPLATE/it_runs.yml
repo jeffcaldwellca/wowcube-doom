@@ -1,0 +1,21 @@
+name: It runs on mine
+description: Tell others which cubes run it
+title: "Runs on: "
+labels: [works]
+body:
+  - type: input
+    id: cube
+    attributes:
+      label: Which cube, and its software version
+      placeholder: Rubik's Founders Edition, OctaviOS ...
+    validations:
+      required: true
+  - type: input
+    id: fps
+    attributes:
+      label: The FPS number on the side of the cube
+      placeholder: 14 to 17
+  - type: textarea
+    id: notes
+    attributes:
+      label: How does it play? Tilting, tapping, sound, twisting

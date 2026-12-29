@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: The file does not get onto the cube
+    url: https://github.com/jeffcaldwellca/wowcube-mac-installer/issues/new/choose
+    about: Bluetooth, pairing and installing belong to the installer.
