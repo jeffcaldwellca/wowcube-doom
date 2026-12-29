@@ -10,7 +10,7 @@ Most of the work in here was done by others:
 | Doom | id Software, 1993-1996 | GPL-2.0-or-later | in DMC100-Doom |
 | Chocolate Doom and doomgeneric, the clean, portable Doom | Simon Howard and contributors; ozkl | GPL-2.0-or-later | in DMC100-Doom, and fetched by the build |
 | [DMC100-Doom](https://github.com/ArturBieniek4/DMC100-Doom), Doom in 32 KB of memory for a clamp meter. **Without it there would be no Doom on a WOWCube** | Artur Bieniek | GPL-2.0-or-later | `vendor/dmc100-doom` (submodule) |
-| [Freedoom](https://freedoom.github.io/) 0.13.0: level, monsters, textures, sounds, music | contributors to the Freedoom project | BSD 3-clause, [text](assets/icon/FREEDOOM-COPYING.txt) | fetched by the build; the pictures in `assets/icon` and `docs/images` |
+| [Freedoom](https://freedoom.github.io/) 0.13.0: level, monsters, textures, sounds, music | contributors to the Freedoom project | BSD 3-clause, [text](assets/icon/FREEDOOM-COPYING.txt) | fetched by the build; the pictures in `assets/icon` and `docs/images`, and the letters of the title |
 | "Stanky Leg Specialist", the music of Freedoom's E1M1 | Lola "BlueWorrior" Harvey | as Freedoom | fetched by the build |
 | [Nuked OPL3](https://github.com/nukeykt/Nuked-OPL3), the AdLib chip that plays the music while building | Nuke.YKT | LGPL-2.1 | fetched by the build, not in the app |
 | [Unicorn](https://www.unicorn-engine.org/), the processor of `tools/cubeemu.c` | Nguyen Anh Quynh and Dang Hoang Vu | GPL-2.0 | fetched by the build, not in the app |

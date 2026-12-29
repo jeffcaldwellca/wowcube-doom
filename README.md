@@ -1,4 +1,4 @@
-# Doom on a WOWCube
+<h1 align="center"><img src="docs/images/title.png" width="700" alt="Doom on a WOWCube"></h1>
 
 [![Build and test](https://github.com/jeffcaldwellca/wowcube-doom/actions/workflows/build.yml/badge.svg)](https://github.com/jeffcaldwellca/wowcube-doom/actions/workflows/build.yml)
 [![Licence: GPL v2 or later](https://img.shields.io/badge/licence-GPL--2.0--or--later-blue)](COPYING)
